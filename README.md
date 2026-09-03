@@ -48,9 +48,10 @@ Scheduled reminders to post on social media.
 
 ---
 
-## Current Affiliate Links
+## Current Listings
 
-- Ethereal Commerce: https://magnificent-pure-ethereal-shop.base44.app?aff=doi8utyaf (Money making software)
+- Three digital products
+- GitHub
 
 ---
 
