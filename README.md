@@ -51,6 +51,8 @@ Scheduled reminders to post on social media.
 ## Current Affiliate Links
 
 - Ethereal Commerce: https://magnificent-pure-ethereal-shop.base44.app?aff=doi8utyaf (Money making software)
+- Affiliate Pulse Access: https://accelerator.justinpresleycash.biz/affiliate-pulse-access.html
+- Forge Empire Access: https://accelerator.justinpresleycash.biz/forge-empire-access.html
 
 ---
 
