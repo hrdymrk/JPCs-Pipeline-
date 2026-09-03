@@ -1,0 +1,17 @@
+{
+  "entity": "ExplodiaListingWatch",
+  "description": "Tracks Explodia product listings and alerts when they go live",
+  "fields": {
+    "product_name": "string — Product name being monitored",
+    "marketplace": "string — Marketplace source, default Explodia",
+    "listing_url": "string — Explodia listing URL",
+    "affiliate_link_id": "string — Linked affiliate offer ID once available",
+    "status": "string — Watching | Live | Paused",
+    "alert_enabled": "boolean — Whether live alerts should be sent",
+    "alert_channel": "string — Email | SMS | In-app",
+    "last_checked_at": "datetime — Last time the listing status was checked",
+    "live_detected_at": "datetime — When the listing was first detected live",
+    "alert_sent_at": "datetime — When the live alert was sent",
+    "notes": "string — Extra launch or tracking notes"
+  }
+}

@@ -46,6 +46,14 @@ Scheduled reminders to post on social media.
 - platform: TikTok, IG, etc.
 - scheduled_time, repeat, notes, completed
 
+### ExplodiaListingWatch
+Tracks Explodia listings and alerts you when a product goes live.
+- product_name, marketplace, listing_url
+- affiliate_link_id: Linked affiliate offer once available
+- status: Watching/Live/Paused
+- alert_enabled, alert_channel
+- last_checked_at, live_detected_at, alert_sent_at, notes
+
 ---
 
 ## Current Affiliate Links
@@ -54,12 +62,21 @@ Scheduled reminders to post on social media.
 
 ---
 
+## Current Explodia Watches
+
+- Income Accelerator — alert when live
+- Blast and Share — alert when live
+- Forge Your Empire — alert when live
+
+---
+
 ## Key Features
 - Dashboard to track clicks and earnings across all affiliate links
 - Contact/lead management database
 - Email blast campaigns tied to affiliate offers
-- Landing page builder for each offer
+- Landing page builder for each affiliate offer
 - Social media share reminders
+- Explodia listing watchlist with live alerts
 - Multi-stream revenue tracking
 
 ---
