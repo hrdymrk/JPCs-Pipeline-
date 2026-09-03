@@ -46,11 +46,23 @@ Scheduled reminders to post on social media.
 - platform: TikTok, IG, etc.
 - scheduled_time, repeat, notes, completed
 
+### ExplodelyListingTask
+Stored automation tasks for listing digital products on Explodely.
+- name, platform, task_type
+- repository_data_sources, products, variables
+- automation_actions, completion_tracking, notifications
+
 ---
 
 ## Current Affiliate Links
 
 - Ethereal Commerce: https://magnificent-pure-ethereal-shop.base44.app?aff=doi8utyaf (Money making software)
+
+---
+
+## Automation Tasks
+
+- List Digital Products to Explodely: `/home/runner/work/affiliatepulse/affiliatepulse/automations/ListDigitalProductsToExplodely.json`
 
 ---
 

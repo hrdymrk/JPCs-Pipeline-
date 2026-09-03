@@ -1,0 +1,104 @@
+{
+  "name": "List Digital Products to Explodely",
+  "description": "Automation task for logging into Explodely, opening the software retailer product forms, and listing the configured digital products.",
+  "platform": "Explodely",
+  "task_type": "browser_automation",
+  "credentials": {
+    "login_target": "Explodely",
+    "requires_interactive_login": true
+  },
+  "repository_data_sources": {
+    "description_sources": [
+      "/home/runner/work/affiliatepulse/affiliatepulse/README.md"
+    ],
+    "layout_sources": [
+      "/home/runner/work/affiliatepulse/affiliatepulse/entities/LandingPage.json",
+      "/home/runner/work/affiliatepulse/affiliatepulse/entities/AffiliateLink.json"
+    ],
+    "load_strategy": "Read the repository-backed description and landing-page layout files at runtime before filling each product form."
+  },
+  "products": [
+    {
+      "product_key": "product_one",
+      "title": "Income Accelerator™ (+ 1,000 Opportunity Seeker Leads)",
+      "price": 97,
+      "delivery_url": "https://justinpresleycash.biz",
+      "support_email": "justin.presley@justinpresleycash.biz",
+      "status": "pending",
+      "live_at": null
+    },
+    {
+      "product_key": "product_two",
+      "title": "Forge Your Empire™ (+ 1,000 B2B Buyer Leads)",
+      "price": 97,
+      "delivery_url": "https://justinpresleycash.biz",
+      "support_email": "justin.presley@justinpresleycash.biz",
+      "status": "pending",
+      "live_at": null
+    },
+    {
+      "product_key": "product_three",
+      "title": "Affiliate Pulse™ (+ 1,000 Niche Affiliate Leads)",
+      "price": 97,
+      "delivery_url": "https://justinpresleycash.biz",
+      "support_email": "justin.presley@justinpresleycash.biz",
+      "status": "pending",
+      "live_at": null
+    }
+  ],
+  "variables": {
+    "product_one_title": "Income Accelerator™ (+ 1,000 Opportunity Seeker Leads)",
+    "product_one_price": 97,
+    "product_one_delivery_url": "https://justinpresleycash.biz",
+    "product_two_title": "Forge Your Empire™ (+ 1,000 B2B Buyer Leads)",
+    "product_two_price": 97,
+    "product_two_delivery_url": "https://justinpresleycash.biz",
+    "product_three_title": "Affiliate Pulse™ (+ 1,000 Niche Affiliate Leads)",
+    "product_three_price": 97,
+    "product_three_delivery_url": "https://justinpresleycash.biz"
+  },
+  "automation_actions": [
+    {
+      "step": 1,
+      "action": "login",
+      "target": "Explodely",
+      "details": "Authenticate to Explodely before starting any retailer listing actions."
+    },
+    {
+      "step": 2,
+      "action": "navigate",
+      "target": "software retailer product forms",
+      "details": "Open the retailer listing area used to create digital product listings."
+    },
+    {
+      "step": 3,
+      "action": "populate_form",
+      "target": "product fields",
+      "details": "For each product, fill title, price, delivery URL, support email, plus any supplementary description and layout values loaded from the repository."
+    },
+    {
+      "step": 4,
+      "action": "publish",
+      "target": "product listing",
+      "details": "Submit each product listing and wait for a live confirmation signal from Explodely."
+    },
+    {
+      "step": 5,
+      "action": "track_live_status",
+      "target": "product state",
+      "details": "When a listing goes live, set the product status to live and store the confirmation timestamp in live_at."
+    }
+  ],
+  "completion_tracking": {
+    "success_condition": "All products have status live and non-null live_at timestamps.",
+    "task_status_field": "completed",
+    "task_completed_at_field": "completed_at"
+  },
+  "notifications": {
+    "on_success": {
+      "play_sound_effect": "you've got mail",
+      "show_alert": true,
+      "alert_message": "List Digital Products to Explodely completed successfully."
+    }
+  }
+}

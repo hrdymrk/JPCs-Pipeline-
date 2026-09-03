@@ -1,0 +1,15 @@
+{
+  "entity": "ExplodelyListingTask",
+  "description": "Stored automation tasks for listing digital products on Explodely",
+  "fields": {
+    "name": "string — Task name",
+    "platform": "string — External platform name",
+    "task_type": "string — Automation category",
+    "repository_data_sources": "json — Repository files used for supplementary content and layout data",
+    "products": "json — Product records with listing details and live status",
+    "variables": "json — Stored runtime variables for product title, price, and delivery URL",
+    "automation_actions": "json — Ordered browser automation steps",
+    "completion_tracking": "json — Live tracking and completion rules",
+    "notifications": "json — Success sound and on-screen alert settings"
+  }
+}
