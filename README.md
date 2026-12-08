@@ -1,5 +1,7 @@
 # AffiliatePulse
 
+**Live dashboard:** [JPC's Pipeline](https://jpc-pipeline.base44.app)
+
 **An all-in-one affiliate marketing dashboard** to manage, track, and optimize your affiliate marketing funnels and track performance across multiple revenue streams.
 
 Built by Mark Hardy — Splitwindowbus E-Commerce LLC
