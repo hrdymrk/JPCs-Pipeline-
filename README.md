@@ -1,6 +1,6 @@
-# AffiliatePulse
+# JPCs Pipeline 
 
-**Live dashboard:** [JPC's Pipeline](https://jpc-pipeline.base44.app)
+**Live dashboard:** [https://jpc-pipeline.base44.app)
 
 **An all-in-one affiliate marketing dashboard** to manage, track, and optimize your affiliate marketing funnels and track performance across multiple revenue streams.
 
@@ -52,7 +52,7 @@ Scheduled reminders to post on social media.
 
 ## Current Affiliate Links
 
-- Ethereal Commerce: https://magnificent-pure-ethereal-shop.base44.app?aff=doi8utyaf (Money making software)
+- Ethereal Commerce: https://jpc-pipeline.base44.app (Money making software)
 
 ---
 
